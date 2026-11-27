@@ -5,6 +5,7 @@
 ECC Assessment Lab helps users explore selected cybersecurity controls, evaluate implementation status, identify potential gaps, track evidence, and understand candidate mappings to ISO/IEC 27001:2022.
 
 > **Disclaimer:** This is an independent, fictional learning and portfolio project. It is not an official NCA assessment tool, compliance rating, or certification. It is not affiliated with or endorsed by the NCA or any real organization. All sample data is fictional.
+link: https://saadali102.github.io/NCA-ECC-Assessment-lab/
 
 ## Overview
 
